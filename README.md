@@ -5,6 +5,7 @@ A machine learning classification project developed in Google Colab to predict h
 ## Team Members
 - **Faisal Mohammed Al-Qarni**
 - **Khaled Abdullah Al-Qahtani**
+- **Hassan Ahmed Almalki**
 
 ## Dataset Overview
 - **Dataset:** Heart Failure Prediction Dataset (`heart.csv`)
